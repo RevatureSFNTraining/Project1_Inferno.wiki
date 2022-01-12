@@ -137,23 +137,65 @@
 
 
 ### Achay
+- **Where you're at:**
+  - studying for PD1
+  - reviewing this week's material
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - study for PD1 and take 3 practice tests
+  - start Project 1
 
 
 ### Adrian
+- **Where you're at:**
+  - Studying for PD1
+  - Review Weeks material for next QC
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study for PD1 Test on Sunday by taking practice tests
+  - Start Project 1
 
 
 ### Clifford
+- **Where you're at:**
+  - Studying for PD1
+  - Doing P1 Org work
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study up on Experience Cloud
+  - Take another Practice Attempt of PD1
 
 
 ### Israel
+-**Where you're at:**
+   - Studying for PD1,  and week 6 material. Added my  P1 cards to the Kanban board.
 
+-**Roadblocks:**
+   - None
+
+-**Going forward**:                                                                                                                                                                                                                                                 
+    - Study PD1/week 6.  Start modifying P0 org for the P1 project.
 
 
 ### Jeffrey
+- **Where you're at:**
+  - Studying for PD1
+  - Work on P1
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study PD1 and work on P1
 
 
 
