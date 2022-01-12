@@ -81,7 +81,17 @@
 
 
 ### Adrian
+- **Where you're at:**
+  - Studying for PD1
+  - Review Week 6 Notes
+  - Studying for QC
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study for PD1 Test on Sunday
+  - Start Project 1
 
 
 ### Clifford
