@@ -217,7 +217,16 @@
 
 
 ### Adrian
+- **Where you're at:**
+  - Studying for PD1
+  - Go through Trailheads on this weeks topics
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study for PD1 and it's practice tests
+  - Start Project 1
 
 
 ### Clifford
