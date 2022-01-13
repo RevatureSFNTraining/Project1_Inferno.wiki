@@ -204,7 +204,16 @@
 
 
 ### Achay
+- **Where you're at:**
+  - studying for PD1
+  - going through trailheads for experience cloud
 
+- **Roadblocks:**
+  - time management
+
+- **Going forward:**
+  - study for PD1 and take practice tests
+  - start Project 1
 
 
 ### Adrian
@@ -212,15 +221,39 @@
 
 
 ### Clifford
+- **Where you're at:**
+  - Studying Experience Cloud
+  - Working on P1
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Framework Experience Cloud Site
+  - Continue PD1 Prep
 
 
 ### Israel
+-**Where you're at:**
+   - Studying for PD1,  and week 6 material. Modified P0 for P1.
 
+-**Roadblocks:**
+   - None
+
+-**Going forward**:                                                                                                                                                                                                                                                 
+    - Study PD1/week 6.  Work LWC and Triggers for P1.
 
 
 ### Jeffrey
+- **Where you're at:**
+  - Work on P1
+  - Study for PD1
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Work on P1 and study for PD1
 
 
 # January 14th, 2022
