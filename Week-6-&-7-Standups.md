@@ -108,13 +108,13 @@
 
 
 ### Israel
--**Where you're at:**
+- **Where you're at:**
    - Studying for PD1, week 6 material, and QC. Planning for P1.
 
--**Roadblocks:**
+- **Roadblocks:**
    - None
 
--**Going forward**:                                                                                                                                                                                                                                                 
+- **Going forward**:                                                                                                                                                                                                                                                 
     - Study PD1/week 6.  Start with P1.
 
 
@@ -176,13 +176,13 @@
 
 
 ### Israel
--**Where you're at:**
+- **Where you're at:**
    - Studying for PD1,  and week 6 material. Added my  P1 cards to the Kanban board.
 
--**Roadblocks:**
+- **Roadblocks:**
    - None
 
--**Going forward**:                                                                                                                                                                                                                                                 
+- **Going forward**:                                                                                                                                                                                                                                                 
     - Study PD1/week 6.  Start modifying P0 org for the P1 project.
 
 
@@ -234,13 +234,13 @@
 
 
 ### Israel
--**Where you're at:**
+- **Where you're at:**
    - Studying for PD1,  and week 6 material. Modified P0 for P1.
 
--**Roadblocks:**
+- **Roadblocks:**
    - None
 
--**Going forward**:                                                                                                                                                                                                                                                 
+- **Going forward**:                                                                                                                                                                                                                                                 
     - Study PD1/week 6.  Work LWC and Triggers for P1.
 
 
