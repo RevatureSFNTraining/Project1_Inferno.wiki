@@ -283,7 +283,15 @@
 
 
 ### Adrian
+- **Where you're at:**
+  - Study for PD1 + Work on P1
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Study for PD1 on Sunday
+  - Work on P1 due next week 
 
 
 ### Clifford
