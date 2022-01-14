@@ -301,13 +301,13 @@
 
 
 ### Israel
--**Where you're at:**
+- **Where you're at:**
    - Studying for PD1,  and week 6 material. Working on LWC for P1.
 
--**Roadblocks:**
+- **Roadblocks:**
    - None
 
--**Going forward**:                                                                                                                                  - Study PD1/week 6.  Work LWC and Triggers for P1.
+- **Going forward**:                                                                                                                                  - Study PD1/week 6.  Work LWC and Triggers for P1.
 
 
 ### Jeffrey
