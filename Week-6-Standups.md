@@ -270,7 +270,16 @@
 
 
 ### Achay
+- **Where you're at:**
+  - studying for PD1
+  - P1
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - study for PD1 and take practice tests
+  - creating P1 org
 
 
 ### Adrian
@@ -278,15 +287,39 @@
 
 
 ### Clifford
+- **Where you're at:**
+  - Studying for PD1
+  - Frameworking P1 Site
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Build Experience Cloud Site
+  - Continue PD1 Prep
+  - Review material from the week
 
 
 ### Israel
+-**Where you're at:**
+   - Studying for PD1,  and week 6 material. Working on LWC for P1.
 
+-**Roadblocks:**
+   - None
+
+-**Going forward**:                                                                                                                                  - Study PD1/week 6.  Work LWC and Triggers for P1.
 
 
 ### Jeffrey
+- **Where you're at:**
+  - Work on P1
+  - Study for PD1
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Work on P1 and study for PD1
 
 
 
