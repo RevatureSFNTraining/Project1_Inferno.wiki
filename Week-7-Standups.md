@@ -2,23 +2,61 @@
 
 
 ### Achay
+- **Where you're at:**
+  - studying for PD1
+  - P1
 
+- **Roadblocks:**
+  - Time Management
+
+- **Going forward:**
+  - study for PD1
+  - start Apex code for P1
 
 
 ### Adrian
+- **Where you're at:**
+  - Splitting time between PD1 and P1
 
+- **Roadblocks:**
+  - Time Management
+
+- **Going forward:**
+  - First PD1 attempt scheduled for Wednesday
+  - Work on P1 for Thursday
 
 
 ### Clifford
+- **Where you're at:**
+  - Working on P1 Experience Site
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Apex Triggers for Experience Site
+  - Finish LWC Module for Experience Site
 
 
 ### Israel
+-**Where you're at:**
+   - Studying week 6 material. Working on LWC, and Apex for P1.
 
+-**Roadblocks:**
+   - Flunked PD1, problems with LWC deployment.
+
+-**Going Forward:                                                                                                                                           - Complete P1.
 
 
 ### Jeffrey
+- **Where you're at:**
+  - Work on P1, take PD1 tonight
 
+- **Roadblocks:**
+  - Time Management
+
+- **Going forward:**
+  - Finish P1, prep presentation with team
 
 
 # January 19th, 2022
