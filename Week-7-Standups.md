@@ -39,13 +39,14 @@
 
 
 ### Israel
--**Where you're at:**
+- **Where you're at:**
    - Studying week 6 material. Working on LWC, and Apex for P1.
 
--**Roadblocks:**
+- **Roadblocks:**
    - Flunked PD1, problems with LWC deployment.
 
--**Going Forward:                                                                                                                                           - Complete P1.
+- **Going Forward:                                                                                                                                           
+   - Complete P1.
 
 
 ### Jeffrey
