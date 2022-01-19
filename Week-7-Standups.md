@@ -63,7 +63,16 @@
 
 
 ### Achay
+- **Where you're at:**
+  - studying for PD1
+  - working on triggers for P1
 
+- **Roadblocks:**
+  - Time Management
+
+- **Going forward:**
+  - study for PD1
+  - finish triggers and lwc for P1
 
 
 ### Adrian
@@ -71,7 +80,15 @@
 
 
 ### Clifford
+- **Where you're at:**
+  - Working on P1 LWC
+  - Working on Apex Class
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Finish Experience Cloud Site
 
 
 ### Israel
@@ -79,7 +96,14 @@
 
 
 ### Jeffrey
+- **Where you're at:**
+  - Finish P1
 
+- **Roadblocks:**
+  - Time Management
+
+- **Going forward:**
+  - Finish P1, prep presentation with team
 
 
 # January 20th, 2022
