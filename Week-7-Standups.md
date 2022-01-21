@@ -77,8 +77,15 @@
 
 
 ### Adrian
+- **Where you're at:**
+  - Working on P1
+  - First PD1 attempt 
 
+- **Roadblocks:**
+  - None
 
+- **Going forward:**
+  - Finish P1
 
 ### Clifford
 - **Where you're at:**
