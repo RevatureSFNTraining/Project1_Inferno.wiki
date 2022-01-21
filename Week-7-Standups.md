@@ -142,7 +142,16 @@
 
 
 ### Achay
+ - **Where you're at:**
+  - studying for PD1
+  - reviewing week's material
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - study for PD1 & take certification exam
+  - P2 
 
 
 ### Adrian
