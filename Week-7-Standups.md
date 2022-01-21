@@ -146,18 +146,49 @@
 
 
 ### Adrian
+- **Where you're at:**
+  - Catching up on Week 6 + 7 Topics
 
+- **Roadblocks:**
+  - Internet Issues makes it harder to get work done
+
+- **Going forward:**
+  - Work on Amplifire's first group project
 
 
 ### Clifford
+- **Where you're at:**
+  - Researching Package-based development
+  - Reviewing this week's material
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Create P2 Kanban cards
+  - Continue work on P2
 
 
 ### Israel
+-**Where you're at:**
+   - Studying week 7 material. Completed P1 and worked on P2.
 
+-**Roadblocks:**
+   - None
+
+-**Going Forward:                                                                                                            
+     - Study week 7 material and work on P2.
 
 
 ### Jeffrey
+- **Where you're at:**
+  - Studying to understand package-based development
+  - Reviewing for quizzes and QC
 
+- **Roadblocks:**
+  - None
+
+- **Going forward:**
+  - Work on P2 with team
 
 
